@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}About - AI Food Recognition{% endblock %}
+{% block content %}
+<div class="glass-panel animate-fade-in" style="width: 100%; max-width: 800px; text-align: center; margin-top: 2rem;">
+    <h2><i class="fa-solid fa-circle-info" style="color: var(--red-primary);"></i> About the System</h2>
+    <p style="color: var(--text-secondary); margin-bottom: 2rem;">Learn more about how our AI recognizes food.</p>
+    
+    <div style="background: rgba(0,0,0,0.2); border-radius: 12px; border: 1px solid var(--glass-border); padding: 1.5rem; text-align: left;">
+        <h3 style="margin-bottom: 1rem;">Powered by Deep Learning</h3>
+        <p>Our application uses a fine-tuned MobileNetV2 architecture trained on the Food-101 dataset. It is capable of recognizing over 101 different categories of food with high accuracy.</p>
+        <p style="margin-top: 1rem;">By combining real-time computer vision (via OpenCV) with a web interface (Flask), the system provides seamless and instantaneous dietary feedback.</p>
+    </div>
+</div>
+{% endblock %}

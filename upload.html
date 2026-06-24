@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block title %}Upload Image - AI Food Recognition{% endblock %}
+{% block content %}
+<div class="glass-panel animate-fade-in" style="width: 100%; max-width: 600px; text-align: center; margin-top: 2rem;">
+    <h2><i class="fa-solid fa-cloud-arrow-up" style="color: var(--red-primary);"></i> Upload Food Image</h2>
+    <p style="color: var(--text-secondary); margin-bottom: 2rem;">Upload an image from your device for AI analysis.</p>
+    
+    <form id="upload-form" enctype="multipart/form-data">
+        <div class="upload-area" id="drop-zone" style="border: 2px dashed var(--glass-border); padding: 3rem; border-radius: 12px; margin-bottom: 2rem; cursor: pointer; transition: all 0.3s ease;">
+            <i class="fa-solid fa-image" style="font-size: 3rem; color: var(--text-secondary); margin-bottom: 1rem;"></i>
+            <p>Drag & drop your image here or click to browse</p>
+            <input type="file" id="file-input" name="file" accept="image/*" style="display: none;">
+        </div>
+        
+        <img id="image-preview" src="#" alt="Preview" style="display: none; max-width: 100%; border-radius: 8px; margin-bottom: 2rem; border: 1px solid var(--glass-border);">
+        
+        <button type="submit" class="btn btn-primary" id="analyze-btn" disabled style="width: 100%;"><i class="fa-solid fa-wand-magic-sparkles"></i> Analyze Food</button>
+    </form>
+    
+    <div id="loading" style="display: none; margin-top: 1rem;">
+        <i class="fa-solid fa-spinner fa-spin" style="color: var(--red-primary); font-size: 2rem;"></i>
+        <p style="margin-top: 0.5rem;">AI is analyzing...</p>
+    </div>
+</div>
+{% endblock %}

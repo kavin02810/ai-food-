@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero-section animate-fade-in">
+    <h1>Real-Time <span>AI Food Recognition</span></h1>
+    <p>Upload a photo or use your live camera to instantly detect food, estimate calories, and get detailed nutritional insights powered by advanced AI.</p>
+    <div>
+        <a href="/upload" class="btn btn-primary" style="margin-right: 1rem;"><i class="fa-solid fa-upload"></i> Upload Image</a>
+        <a href="/camera" class="btn btn-glass"><i class="fa-solid fa-video"></i> Live Camera</a>
+    </div>
+</section>
+
+<section class="action-cards animate-fade-in" style="animation-delay: 0.2s;">
+    <div class="card glass-panel">
+        <i class="fa-solid fa-bolt card-icon"></i>
+        <h3>Instant Detection</h3>
+        <p>Recognizes over 100+ food items accurately in milliseconds.</p>
+    </div>
+    <div class="card glass-panel">
+        <i class="fa-solid fa-fire card-icon"></i>
+        <h3>Calorie Estimation</h3>
+        <p>Get reliable calorie estimations based on the recognized food.</p>
+    </div>
+    <div class="card glass-panel">
+        <i class="fa-solid fa-chart-pie card-icon"></i>
+        <h3>Macro Breakdown</h3>
+        <p>Detailed view of proteins, carbs, fats, and fiber content.</p>
+    </div>
+</section>
+{% endblock %}

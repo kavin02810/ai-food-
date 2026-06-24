@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}Live Camera - AI Food Recognition{% endblock %}
+{% block content %}
+<div class="glass-panel animate-fade-in" style="width: 100%; max-width: 800px; text-align: center; margin-top: 2rem;">
+    <h2><i class="fa-solid fa-video" style="color: var(--red-primary);"></i> Live Camera Detection</h2>
+    <p style="color: var(--text-secondary); margin-bottom: 2rem;">Point your camera at the food to get real-time predictions.</p>
+    
+    <div class="camera-container" style="position: relative; border-radius: 12px; overflow: hidden; border: 1px solid var(--glass-border); background: #000; min-height: 400px; display: flex; justify-content: center; align-items: center;">
+        <img src="{{ url_for('video_feed') }}" width="100%" alt="Live Video Feed">
+        <div class="overlay" style="position: absolute; bottom: 20px; left: 50%; transform: translateX(-50%); background: rgba(0,0,0,0.7); padding: 10px 20px; border-radius: 8px; backdrop-filter: blur(5px); border: 1px solid var(--red-glow);">
+            <p style="font-weight: bold; font-size: 1.2rem; color: #fff;">Scanning...</p>
+        </div>
+    </div>
+    
+    <div style="margin-top: 2rem;">
+        <a href="/prediction" class="btn btn-glass"><i class="fa-solid fa-chart-bar"></i> View Latest Results</a>
+    </div>
+</div>
+{% endblock %}

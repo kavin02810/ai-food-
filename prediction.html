@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% block title %}Prediction Result - AI Food Recognition{% endblock %}
+{% block content %}
+<div id="prediction-container" class="glass-panel animate-fade-in" style="width: 100%; max-width: 800px; margin-top: 2rem;">
+    <h2 style="text-align: center; margin-bottom: 2rem;"><i class="fa-solid fa-square-check" style="color: var(--red-primary);"></i> Analysis Results</h2>
+    
+    <div style="display: flex; flex-wrap: wrap; gap: 2rem; align-items: flex-start;">
+        <div style="flex: 1; min-width: 300px;">
+            <img id="pred-image" src="" alt="Analyzed Food" style="width: 100%; border-radius: 12px; border: 1px solid var(--glass-border);">
+        </div>
+        
+        <div style="flex: 1; min-width: 300px;">
+            <div style="background: rgba(0,0,0,0.3); padding: 1.5rem; border-radius: 12px; margin-bottom: 1.5rem; border-left: 4px solid var(--red-primary);">
+                <p style="color: var(--text-secondary); font-size: 0.9rem; text-transform: uppercase;">Detected Food</p>
+                <h3 id="pred-class" style="font-size: 2rem; margin: 0.5rem 0;">-</h3>
+                <p>Confidence: <span id="pred-conf" style="color: #4CAF50; font-weight: bold;">-</span></p>
+            </div>
+            
+            <h3>Nutritional Information</h3>
+            <ul style="list-style: none; margin-top: 1rem;">
+                <li style="display: flex; justify-content: space-between; padding: 0.8rem 0; border-bottom: 1px solid var(--glass-border);">
+                    <span><i class="fa-solid fa-fire" style="color: var(--red-primary); width: 25px;"></i> Calories</span>
+                    <span id="nutr-cal" style="font-weight: bold;">-</span>
+                </li>
+                <li style="display: flex; justify-content: space-between; padding: 0.8rem 0; border-bottom: 1px solid var(--glass-border);">
+                    <span><i class="fa-solid fa-dumbbell" style="color: var(--red-primary); width: 25px;"></i> Protein</span>
+                    <span id="nutr-pro" style="font-weight: bold;">-</span>
+                </li>
+                <li style="display: flex; justify-content: space-between; padding: 0.8rem 0; border-bottom: 1px solid var(--glass-border);">
+                    <span><i class="fa-solid fa-bread-slice" style="color: var(--red-primary); width: 25px;"></i> Carbs</span>
+                    <span id="nutr-carb" style="font-weight: bold;">-</span>
+                </li>
+                <li style="display: flex; justify-content: space-between; padding: 0.8rem 0; border-bottom: 1px solid var(--glass-border);">
+                    <span><i class="fa-solid fa-cheese" style="color: var(--red-primary); width: 25px;"></i> Fat</span>
+                    <span id="nutr-fat" style="font-weight: bold;">-</span>
+                </li>
+                <li style="display: flex; justify-content: space-between; padding: 0.8rem 0;">
+                    <span><i class="fa-solid fa-leaf" style="color: var(--red-primary); width: 25px;"></i> Fiber</span>
+                    <span id="nutr-fib" style="font-weight: bold;">-</span>
+                </li>
+            </ul>
+        </div>
+    </div>
+</div>
+{% endblock %}
